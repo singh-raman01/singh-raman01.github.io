@@ -1,0 +1,17 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (only if you ever add tooling later)
+node_modules/
+
+# Local secrets — if you ever decide to add an env file
+.env
+.env.local

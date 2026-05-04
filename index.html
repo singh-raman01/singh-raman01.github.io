@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ramandeep Singh — Software Engineer</title>
+    <meta
+      name="description"
+      content="Ramandeep Singh — Software Engineer. Open source, side projects, systems."
+    />
+    <meta property="og:title" content="Ramandeep Singh — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Building things that didn't exist before I made them."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="frame-outer" role="main">
+      <div class="frame">
+        <span class="crn tl" aria-hidden="true"></span>
+        <span class="crn tr" aria-hidden="true"></span>
+        <span class="crn bl" aria-hidden="true"></span>
+        <span class="crn br" aria-hidden="true"></span>
+
+        <!-- ── NAV ───────────────────────────────────────── -->
+        <nav aria-label="Panel navigation">
+          <div class="nav">
+            <span
+              class="nav-logo"
+              role="button"
+              tabindex="0"
+              onclick="switchPanel('home')"
+              onkeydown="if (event.key === 'Enter') switchPanel('home');"
+              aria-label="Go to home"
+              ><em>R</em>.<em>S</em></span
+            >
+
+            <!-- Desktop tabs (hidden on mobile) -->
+            <div class="nav-tabs" role="tablist">
+              <button
+                class="nav-tab active"
+                data-panel="home"
+                role="tab"
+                aria-selected="true"
+                aria-controls="p-home"
+              >
+                Home
+              </button>
+              <button
+                class="nav-tab"
+                data-panel="work"
+                role="tab"
+                aria-selected="false"
+                aria-controls="p-work"
+              >
+                Work
+              </button>
+              <button
+                class="nav-tab"
+                data-panel="experience"
+                role="tab"
+                aria-selected="false"
+                aria-controls="p-experience"
+              >
+                Experience
+              </button>
+              <button
+                class="nav-tab"
+                data-panel="photos"
+                role="tab"
+                aria-selected="false"
+                aria-controls="p-photos"
+              >
+                Photos
+              </button>
+              <button
+                class="nav-tab"
+                data-panel="life"
+                role="tab"
+                aria-selected="false"
+                aria-controls="p-life"
+              >
+                Personal
+              </button>
+            </div>
+
+            <div class="nav-right">
+              <span class="nav-avail">
+                <span class="dot" aria-hidden="true"></span>
+                Open to work
+              </span>
+              <span class="nav-panel-num" id="panel-num" aria-live="polite"
+                >01</span
+              >
+              <!-- Hamburger button (visible on mobile only) -->
+              <button
+                class="nav-hamburger"
+                id="nav-hamburger"
+                aria-label="Open menu"
+                aria-expanded="false"
+              >
+                <span></span><span></span><span></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile dropdown menu -->
+          <div class="nav-dropdown" id="nav-dropdown" aria-hidden="true">
+            <button class="nav-dropdown-item active" data-panel="home">
+              Home
+            </button>
+            <button class="nav-dropdown-item" data-panel="work">Work</button>
+            <button class="nav-dropdown-item" data-panel="experience">
+              Experience
+            </button>
+            <button class="nav-dropdown-item" data-panel="photos">
+              Photos
+            </button>
+            <button class="nav-dropdown-item" data-panel="life">
+              Personal
+            </button>
+          </div>
+        </nav>
+
+        <!-- ── PANELS ────────────────────────────────────── -->
+        <div class="panels">
+          <!-- HOME -->
+          <section
+            class="panel active"
+            id="p-home"
+            role="tabpanel"
+            aria-label="Home"
+          >
+            <div class="home-scroll">
+              <div class="home-top">
+                <p class="home-meta">Software Engineer Based in Taiwan</p>
+              </div>
+
+              <div class="home-welcome-wrap">
+                <p class="home-greeting">Welcome</p>
+                <h1 class="home-headline">
+                  Good to have<br />
+                  <span class="outline">you here.</span>
+                </h1>
+                <p class="home-quote" id="home-quote"></p>
+              </div>
+
+              <div class="home-bottom">
+                <div class="home-ticker-wrap" aria-hidden="true">
+                  <div class="home-ticker" id="ticker"></div>
+                </div>
+                <div class="home-info">
+                  <p class="home-bio" id="home-bio-snippet"></p>
+                  <!--
+                    BUTTONS — the GitHub, LinkedIn, and Email links are
+                    auto-wired from js/content.js (GITHUB / LINKEDIN / EMAIL).
+                  -->
+                  <div class="home-ctas">
+                    <a
+                      id="github-btn"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn"
+                    >
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
+                        />
+                      </svg>
+                      GitHub
+                    </a>
+                    <a
+                      id="linkedin-btn"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn"
+                    >
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                        />
+                      </svg>
+                      LinkedIn
+                    </a>
+                    <a id="email-btn" href="#" class="btn">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                        />
+                        <polyline points="22,6 12,13 2,6" />
+                      </svg>
+                      Email
+                    </a>
+                    <!-- CV button — links to resume.pdf in your project root -->
+                    <a href="./resume.pdf" download class="btn">
+                      <svg
+                        width="11"
+                        height="11"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+                        />
+                        <polyline points="14,2 14,8 20,8" />
+                        <line x1="12" y1="12" x2="12" y2="18" />
+                        <line x1="9" y1="15" x2="15" y2="15" />
+                      </svg>
+                      CV
+                    </a>
+                    <button class="btn primary" onclick="switchPanel('work')">
+                      See Work &rarr;
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- /home-scroll -->
+          </section>
+
+          <!-- WORK -->
+          <section class="panel" id="p-work" role="tabpanel" aria-label="Work">
+            <div class="panel-header">
+              <h2 class="panel-title">Selected Work</h2>
+              <p class="panel-hint">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M15 7l5 5-5 5" />
+                </svg>
+                <span class="hint-desktop"
+                  >Click a card &middot; drag to explore</span
+                >
+                <span class="hint-mobile">Tap a card to expand</span>
+              </p>
+            </div>
+            <!-- Mobile project switcher (injected by JS on mobile) -->
+            <div
+              class="mobile-proj-nav"
+              id="mobile-proj-nav"
+              aria-hidden="true"
+            ></div>
+            <!-- Cards injected by main.js -->
+            <div
+              class="work-strip"
+              id="work-strip"
+              role="list"
+              aria-label="Projects"
+            ></div>
+          </section>
+
+          <!-- EXPERIENCE -->
+          <section
+            class="panel"
+            id="p-experience"
+            role="tabpanel"
+            aria-label="Experience"
+          >
+            <div class="panel-header">
+              <h2 class="panel-title">Experience</h2>
+              <p class="panel-hint">Where I have been</p>
+            </div>
+            <div class="exp-body">
+              <div class="exp-timeline" id="exp-timeline"></div>
+            </div>
+          </section>
+
+          <!-- PHOTOS -->
+          <section
+            class="panel"
+            id="p-photos"
+            role="tabpanel"
+            aria-label="Photos"
+          >
+            <div class="panel-header">
+              <h2 class="panel-title">Through the Lens</h2>
+              <p class="panel-hint">Via Flickr</p>
+            </div>
+            <div class="photos-body">
+              <div class="photos-grid" id="photos-grid">
+                <p class="photos-status" id="photos-status">
+                  Loading photos&hellip;
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- PERSONAL -->
+          <section
+            class="panel"
+            id="p-life"
+            role="tabpanel"
+            aria-label="Personal"
+          >
+            <div class="panel-header">
+              <h2 class="panel-title">Personal</h2>
+              <p class="panel-hint">Beyond the code</p>
+            </div>
+            <div class="life-body">
+              <div class="about-block">
+                <div>
+                  <p class="about-label">About Me</p>
+                  <h3 class="about-title">
+                    The<br />Person<br />Behind<br />the Code
+                  </h3>
+                </div>
+                <p class="about-bio" id="about-bio">Loading&hellip;</p>
+              </div>
+              <div class="life-grid" id="life-grid"></div>
+              <div class="books-section">
+                <div class="books-header">
+                  <div class="book-anim" aria-hidden="true">
+                    <div class="book-page left"></div>
+                    <div class="book-spine"></div>
+                    <div class="book-page right"></div>
+                  </div>
+                  <div>
+                    <p class="about-label">Reading</p>
+                    <h3 class="books-section-title">On My Shelf</h3>
+                  </div>
+                </div>
+                <p class="books-sub-label">Currently reading</p>
+                <div id="books-currently"></div>
+                <p class="books-sub-label books-sub-label--rec">
+                  Recommended reads
+                </p>
+                <div id="books-rec"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <!-- /panels -->
+      </div>
+      <!-- /frame -->
+    </div>
+    <!-- /frame-outer -->
+
+    <!-- PROJECT MODAL -->
+    <div class="proj-backdrop" id="proj-backdrop" aria-hidden="true">
+      <div
+        class="proj-modal"
+        id="proj-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pm-name"
+      >
+        <button class="proj-close" id="proj-close" aria-label="Close">
+          &#x2715;
+        </button>
+        <div class="pm-scroll">
+          <span class="pm-num" id="pm-num"></span>
+          <h2 class="pm-name" id="pm-name"></h2>
+          <div class="pm-status-row" id="pm-status-row"></div>
+          <p class="pm-long-desc" id="pm-long-desc"></p>
+          <div class="pm-tags" id="pm-tags"></div>
+          <div class="pm-links" id="pm-links"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/content.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

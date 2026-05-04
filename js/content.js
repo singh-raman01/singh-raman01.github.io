@@ -22,7 +22,7 @@
 ────────────────────────────────────────────────────────────────── */
 const GITHUB = "singh-raman01"; // ← your GitHub username
 const LINKEDIN = "ramandeep-singh-178551305"; // ← your LinkedIn handle
-const EMAIL = "rds.ramandeeep@gmail.com"; // ← your email address
+const EMAIL = "rds.ramandeeep+portfolio@gmail.com"; // ← your email address
 
 /* ── HOME QUOTE ─────────────────────────────────────────────────────
    Appears below the headline on the home page.

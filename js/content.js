@@ -20,9 +20,9 @@
              LinkedIn button on the home page)
    EMAIL:    your email address (auto-wired into the mailto: button)
 ────────────────────────────────────────────────────────────────── */
-const GITHUB = "ramandeep-singh"; // ← your GitHub username
-const LINKEDIN = "your-handle"; // ← your LinkedIn handle
-const EMAIL = "you@example.com"; // ← your email address
+const GITHUB = "singh-raman01"; // ← your GitHub username
+const LINKEDIN = "ramandeep-singh-178551305"; // ← your LinkedIn handle
+const EMAIL = "rds.ramandeeep@gmail.com"; // ← your email address
 
 /* ── HOME QUOTE ─────────────────────────────────────────────────────
    Appears below the headline on the home page.
